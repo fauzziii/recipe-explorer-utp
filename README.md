@@ -1,6 +1,25 @@
-# recipe_explorer
+# Recipe Explorer - UTP Mobile Programming
 
-A new Flutter project.
+**Nama:** Ahmad Fauzi  
+**NPM:** 065124154  
+**Kelas:** GAB C
+
+Aplikasi katalog resep masakan berbasis Flutter yang mengambil data dari TheMealDB API. Aplikasi ini menggunakan kombinasi **Public API (HTTP)** dan **Local Storage (SharedPreferences)** untuk menyimpan resep favorit.
+
+## Fitur Utama
+
+- Mencari resep dari API TheMealDB.
+- Melihat detail resep (gambar, kategori, asal daerah).
+- Menyimpan resep ke daftar Favorit (Local Storage).
+- Menghapus resep dari daftar Favorit.
+
+## Cara Menjalankan
+
+1. Clone repo ini.
+2. Jalankan `flutter pub get` untuk menginstall dependensi.
+3. Jalankan di emulator/HP: `flutter run`
+4. (Khusus Flutter Web/Chrome): Gunakan perintah ini untuk menghindari error CORS API:
+   `flutter run -d chrome --web-browser-flag "--disable-web-security"`
 
 ## Getting Started
 
